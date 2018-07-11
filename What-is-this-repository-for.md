@@ -1,4 +1,4 @@
-This is temporary fork of https://cgit.freedesktop.org/spice/spice-gtk/ intended for development of CD-sharing feature.
+This is temporary fork of https://cgit.freedesktop.org/spice/spice-gtk/ intended for development and integration of CD-sharing feature. 
 
 The master branch of CD sharing integration is 'cd-linux', it can be built for Linux environment and by intention shall be merged upstream completely after reviews.
 
