@@ -1,6 +1,6 @@
 This is temporary fork of https://cgit.freedesktop.org/spice/spice-gtk/ intended for development and integration of CD-sharing feature. 
 
-The master branch of CD sharing integration is 'cd-linux', it can be built for Linux environment and by intention shall be merged upstream completely after reviews.
+The master branch of CD sharing integration is **'cd-linux**', it can be built for Linux environment and by intention shall be merged upstream completely after reviews. **This is the branch for preliminary code review**.
 
 Auxilliary branch 'cd-win' contains several fixes to make mingw build simpler (mingw packages are not aligned with existing Spice-GTK master branch). Except of that, all the commits in this branch are merged from 'cd-linux'.
 
@@ -12,7 +12,7 @@ New files added to the project:
 
 **cd-usb-bulk-msd.c, .h** - USB mass storage device
 
-**cd-scsi.c** - simple SCSI engine for CD device
+**cd-scsi.c, .h** - simple SCSI engine for CD device
 
 **usb-device-redir-widget.c** - new widget supporting USB redirection and shared CD
 
