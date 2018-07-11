@@ -2,6 +2,8 @@ This is temporary fork of https://cgit.freedesktop.org/spice/spice-gtk/ intended
 
 The master branch of CD sharing integration is **'cd-linux**', it can be built for Linux environment and by intention shall be merged upstream completely after reviews. **This is the branch for preliminary code review**.
 
+We suggest to open issues in this repo for the comments/requests during code review.
+
 Auxilliary branch 'cd-win' contains several fixes to make mingw build simpler (mingw packages are not aligned with existing Spice-GTK master branch). Except of that, all the commits in this branch are merged from 'cd-linux'.
 
 If by mistake some real commits pushed to this branch they should be 'cherry-picked' to 'cd-linux'.
@@ -31,3 +33,5 @@ Made some changes in following existing files:
 **win-usb-dev.c** - changed to trigger update of list of devices (Windows only)
 
 **configure.ac** - add configuration options to suppress CD sharing and new widget
+
+Changes in other files should be insignificant
