@@ -30,3 +30,4 @@ Made some changes in following existing files:
 
 **win-usb-dev.c** - changed to trigger update of list of devices (Windows only)
 
+**configure.ac** - add configuration options to suppress CD sharing and new widget
