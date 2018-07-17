@@ -16,6 +16,8 @@ New files added to the project:
 
 **cd-scsi.c, .h** - simple SCSI engine for CD device
 
+**cd-device.h, cd-device-linux.c, cd-device-win.c** - system-dependent operations related to distinguishing between local CD device and image file, checking whether local CD device is available, CD ejection/loading
+
 **usb-device-redir-widget.c** - new widget supporting USB redirection and shared CD
 
 Added significant content to following existing files:
